@@ -19,5 +19,3 @@ They trace requests, run jobs, store data, and map code and pipelines.
 <a href="https://github.com/Sendiw14/Traceflow"><img src="assets/traceflow.webp" width="49%" alt="Traceflow. Find the slow request, and why."></a> <a href="https://github.com/Sendiw14/Clusterx"><img src="assets/clusterx.webp" width="49%" alt="Clusterx. Jobs that outlive their workers."></a>
 <a href="https://github.com/Sendiw14/TinySQL"><img src="assets/tinysql.webp" width="32%" alt="TinySQL. A small database, written from scratch in Rust."></a> <a href="https://github.com/Sendiw14/Archmap"><img src="assets/archmap.webp" width="32%" alt="Archmap. See the architecture behind your code."></a> <a href="https://github.com/Sendiw14/Dataweave"><img src="assets/dataweave.webp" width="32%" alt="Dataweave. Know where every number came from."></a>
 </p>
-
-Tap a poster to see the code. Sip and Veil aren't public yet, so theirs comes later.
